@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning HTML</title>
+</head>
+<body>
+    <h1>Pemrograman Web</h1>
+    <p>Belajar React, PHP, VueJS</p>
+    <pre>
+        Belajar HTML di Lab
+    </pre>    
+    
+
+    <!---Tipografi-->
+    <h4>Pengubahan Font</h4>
+    <font face="Times New Roman" size ="12" color="red"><b>Nusa Putra</b></font face><br>
+    <font face="Times New Roman" size ="12" color="blue"><i>Nusa Putra</i></font face><br>
+    <font face="Times New Roman" size ="12" color="green"><u>Nusa Putra</u></font face><br>
+    
+        
+    <!---List Ordered/Unordered-->
+    <ol>
+        <li>Python</li>
+        <li>JS</li>
+        <li>Angular</li>
+    </ol>
+
+    <ul>
+        <li>Python</li>
+        <li>JS</li>
+        <li>Angular</li>
+    </ul>
+
+
+    <!---Penggunaan Link-->
+    <ol>
+        <a href="https://github.com/Arzstyle/project-akhir-machine-learning">Github</a><br>
+        <a href="mailto:akbar.rizky_ti23@nusaputra.ac.id">Contact Us</a><br>
+        <a href="file.docx">Download Here</a>
+    </ol>
+
+    <table border="1">
+        <tr>
+            <td>Nama</td>
+            <td>:</td>
+            <td>akbar</td>
+        </tr>
+
+        <tr>
+            <td>Kelas</td>
+            <td>:</td>
+            <td>TI23F</td>
+        </tr>
+
+        <tr>
+            <td>Alamat</td>
+            <td>:</td>
+            <td>Cisaat</td>
+        </tr>
+        
+    </table>
+
+    <form method="POST" action="">
+
+    </form>
+    Nama : <input type="text" length="" placeholder="Isikan nama anda"><br>
+    Agama :<select>
+        <option value="1">Islam</option>
+        <option value="2">Katolik</option>
+        <option value="3">Kristen</option>
+        <option value="4">Hindu</option>
+        <option value="5">Budha</option>
+        <option value="6">Konghucu</option>
+    </select><br>
+    Umur : <input type="number"><br>
+    <button>Submit</button>
+
+    <script>
+        function getUser(){
+            let nama = document.getElementById("nama").value
+            let result = document.getElementById("result")
+            result.innerHTML = nama
+            alert(nama)
+        }
+    </script>
+</body>
+</html>
